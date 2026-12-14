@@ -1,5 +1,41 @@
 # AI Skills Public
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Skills](https://img.shields.io/badge/installable%20skills-12-blue.svg)](#installable-skills)
+[![Format](https://img.shields.io/badge/format-SKILL.md-green.svg)](#installable-skills)
+
+**Installable `SKILL.md` agent skills for Codex and compatible agents** —
+image/video direction, prompt engineering, and developer workflows, mostly in
+Chinese. This repository is the single source of truth for the maintainer's
+agent rules and skills, synced across three environments, with validation
+scripts and documented third-party attribution. Star it if you find it useful.
+
+```bash
+npx skills add aoeking21/ai-skills-public --skill <skill-name> -g -a codex -y
+```
+
+## Installable skills
+
+| Skill | What it does |
+| --- | --- |
+| `aoeking-xiezhen-director` | Portrait-photo direction with identity locking and continuity checks |
+| `portrait-master-director` | Master-level portrait prompt direction |
+| `pose-gallery-director` | Pose lookup by keyword, wired into portrait workflows |
+| `wechat-miniprogram-builder` | WeChat mini-program lifecycle: build, review, launch |
+| `find-skills` | Discover and install agent skills |
+| `grill-me` / `grilling` | Structured questioning to stress-test plans |
+| `grill-with-docs` | Plan grilling grounded in project documents |
+| `handoff` | Session handoff summaries for long-running work |
+| `triage` | Issue triage workflow |
+| `domain-modeling` | Domain glossary and ADR modeling |
+| `setup-matt-pocock-skills` | Project setup for the Matt Pocock skill set |
+
+More skills (video direction, developer workflows, photography) are landing in
+upcoming releases — see [CHANGELOG.md](CHANGELOG.md). Contributions welcome:
+[CONTRIBUTING.md](CONTRIBUTING.md).
+
+---
+
 aoeking21 的 AI Skills 合集：图像生成、提示词工程与 Agent 工作流的技能与规则。
 
 > **English:** A curated collection of AI agent skills and prompts (image generation, prompt engineering, agent workflows) for Codex / Claude Code / other `SKILL.md`-compatible agents. Most content is in Chinese.
