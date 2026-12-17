@@ -5,14 +5,28 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-### Added
-- English introduction and full installable-skills table in README.
-- `CHANGELOG.md`, `CONTRIBUTING.md`, and issue templates.
-
 ### Planned
-- Video-direction skills (face-lock, photo-environment, first-frame directors).
 - Developer workflow skills (defect discovery, verification loops, prompt grounding gate).
 - Photography director skills and a v1.0.0 release.
+
+## [0.2.0] - 2026-12-17
+
+### Added
+- Video-direction skills under `skills/`: `face-lock-video` (identity-locked
+  image-to-video with a DeepFace acceptance gate), `photo-env-video`
+  (photo-environment-adaptive replication, with `fetch_hot.py` hot-list
+  helper), `video-script-director` (script package with 14-field shot table
+  and per-shot cost), and `first-frame-video-director` (first-frame prompts:
+  face goes to the image, words only direct motion).
+- Third-party method attributions and license notes for the new skills in
+  `agents-skills/THIRD_PARTY_SKILLS.md`.
+
+### Changed
+- README installable-skills table now lists 16 skills.
+
+### Added (previously unreleased)
+- English introduction and full installable-skills table in README.
+- `CHANGELOG.md`, `CONTRIBUTING.md`, and issue templates.
 
 ## [0.1.0] - 2026-11-20
 

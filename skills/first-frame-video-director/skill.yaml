@@ -1,0 +1,6 @@
+name: first-frame-video-director
+title: first-frame-video-director
+version: 1.2.0
+description: 首帧视频提示词。按 @Kainative 拆解 @bobolv235824 九秒眨眼转头视频的方法，把一张 9:16 首帧图改写成可直接投喂视频模型的完整提示词：脸交给图，文字只管动作。新增 A2 表情变化模式（面部肌肉按 6 秒时间轴变化，头部可以自然地动）。触发方式：「首帧视频」、$first-frame-video-director。
+category: Work and knowledge
+include_in_prompt: false

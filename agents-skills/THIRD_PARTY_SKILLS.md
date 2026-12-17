@@ -46,3 +46,16 @@ Installed by copy (not `npx skills add`). find-skills is NOT linked into `agents
 | image-generation/nuyoah-xiezhen-prompt/upstream | https://github.com/nuyoah-ai-works/nuyoah-xiezhen-prompt （© 南鸢 nuyoah） | MIT（见 upstream/LICENSE） |
 
 上游 MIT 许可原文见 `third_party_licenses/`。
+
+## v0.2.0 视频系技能的方法来源 / Method sources (2026-12-17)
+
+以下技能为作者原创综合，只摘编规则与措辞并注明出处，未整装、未复制上游文件或脚本；上游许可如下：
+
+| 技能 | 方法来源 | 许可 |
+| --- | --- | --- |
+| skills/face-lock-video | ndpvt-web/capy-video-gen-skill（两阶段流程与实测数据）；LuoJiangYong/muse-video-skill（Flow 操作规则）；Frio99/muse-ugc-skills（单母图派生）；masonmosen/muse-video-prompt-skill（接续警示） | MIT（各上游） |
+| skills/photo-env-video | JuneYaooo/rea-video（对标判定、包装层隔离，经手册转述） | Apache-2.0 |
+| skills/video-script-director | HardestStories 短片工作流（流程骨架）；lis022892-dot/promptforge-ai（叙事打分结构）；Frio99/muse-ugc-skills、LuoJiangYong/muse-video-skill（生成清单、资产登记）；JuneYaooo/rea-video（包装层隔离）；X 公开帖方法摘要（@Diesol、@PJaccetturo、@meAsifAi、@LiEvancool，帖链接见技能内） | MIT / Apache-2.0；X 帖仅摘要方法并附链接 |
+| skills/first-frame-video-director | X @Kainative 拆解帖与 @bobolv235824 原提示词（方法改写，帖链接见技能内） | 仅摘要改写并附链接；原帖完整示例文本许可未核清，未再分发 |
+
+未收录（许可未核清）：first-frame-video-director 的原帖逐字示例、photo-env-video 曾引用的提示词候选池，均未随 v0.2.0 发布。

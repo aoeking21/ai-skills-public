@@ -1,7 +1,7 @@
 # AI Skills Public
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/installable%20skills-12-blue.svg)](#installable-skills)
+[![Skills](https://img.shields.io/badge/installable%20skills-16-blue.svg)](#installable-skills)
 [![Format](https://img.shields.io/badge/format-SKILL.md-green.svg)](#installable-skills)
 
 **Installable `SKILL.md` agent skills for Codex and compatible agents** —
@@ -29,8 +29,12 @@ npx skills add aoeking21/ai-skills-public --skill <skill-name> -g -a codex -y
 | `triage` | Issue triage workflow |
 | `domain-modeling` | Domain glossary and ADR modeling |
 | `setup-matt-pocock-skills` | Project setup for the Matt Pocock skill set |
+| `face-lock-video` | Identity-locked face consistency for image-to-video: multi-angle identity pack, two-stage generation, DeepFace acceptance gate |
+| `photo-env-video` | Photo-environment-adaptive video: read the photo's scene, map falling elements/light/mood, replicate trending formats with face lock |
+| `video-script-director` | Video script director: one-line film, five-beat arc, continuity bible, 14-field shot table with per-shot Flow cost |
+| `first-frame-video-director` | First-frame video prompts: face goes to the image, words only direct motion (blink/turn realism rules) |
 
-More skills (video direction, developer workflows, photography) are landing in
+More skills (developer workflows, photography) are landing in
 upcoming releases — see [CHANGELOG.md](CHANGELOG.md). Contributions welcome:
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
