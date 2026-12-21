@@ -1,0 +1,6 @@
+name: defect-fixing-verification-loop
+title: "Defect Fixing and Verification Loop"
+version: "1.9"
+description: "Phases 2-4 (preparation, fixing, final check) of a four-phase defect procedure. Companion to defect-discovery. Vendored from Chisiki1/muse-agent-operations-kit (MIT)."
+category: "Work and knowledge"
+include_in_prompt: false

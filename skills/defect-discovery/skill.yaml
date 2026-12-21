@@ -1,0 +1,6 @@
+name: defect-discovery
+title: "Defect Discovery (Full Code Audit)"
+version: "1.9"
+description: "Phase 1 (derivation) of a four-phase defect procedure: discover latent defects with evidence-linked findings and an explicit coverage statement. Vendored from Chisiki1/muse-agent-operations-kit (MIT)."
+category: "Work and knowledge"
+include_in_prompt: false

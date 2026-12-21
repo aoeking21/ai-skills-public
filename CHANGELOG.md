@@ -6,8 +6,23 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Planned
-- Developer workflow skills (defect discovery, verification loops, prompt grounding gate).
 - Photography director skills and a v1.0.0 release.
+
+## [0.3.0] - 2026-12-21
+
+### Added
+- Developer workflow skills under `skills/`: `defect-discovery` and
+  `defect-fixing-verification-loop` (four-phase latent-defect procedure,
+  vendored from Chisiki1/muse-agent-operations-kit under MIT, see
+  `third_party_licenses/`), `grounded-prompt-gate` (research grounding,
+  length/element checks, and paid-generation accounting), and
+  `research-first` (check X, GitHub and forums for existing solutions
+  before building).
+- Third-party attribution for the vendored defect skills in
+  `agents-skills/THIRD_PARTY_SKILLS.md`.
+
+### Changed
+- README installable-skills table now lists 20 skills.
 
 ## [0.2.0] - 2026-12-17
 

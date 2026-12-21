@@ -1,0 +1,6 @@
+name: grounded-prompt-gate
+title: "Grounded Prompt and Generation Gate"
+version: "1.0.0"
+description: "Verify research grounding, requested elements and length before delivering a detailed prompt; account for segments, seconds and points before paid generation; check action, audio and numbers before calling a finished piece done."
+category: "Creation"
+include_in_prompt: false

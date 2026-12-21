@@ -1,0 +1,6 @@
+name: research-first
+title: "Research First （先查再动手）"
+version: "1.0.0"
+description: "Before solving a problem, adopting a tool, or inventing a usage, check X, GitHub, and relevant forums for an existing solution first; only build after the known solutions are exhausted or proven unfit."
+category: "Work and knowledge"
+include_in_prompt: false

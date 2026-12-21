@@ -59,3 +59,10 @@ Installed by copy (not `npx skills add`). find-skills is NOT linked into `agents
 | skills/first-frame-video-director | X @Kainative 拆解帖与 @bobolv235824 原提示词（方法改写，帖链接见技能内） | 仅摘要改写并附链接；原帖完整示例文本许可未核清，未再分发 |
 
 未收录（许可未核清）：first-frame-video-director 的原帖逐字示例、photo-env-video 曾引用的提示词候选池，均未随 v0.2.0 发布。
+
+## v0.3.0 开发者系技能来源 / Developer skills (2026-12-21)
+
+| 路径 | 上游 | 许可 |
+| --- | --- | --- |
+| skills/defect-discovery, skills/defect-fixing-verification-loop | https://github.com/Chisiki1/muse-agent-operations-kit （© 2026 Chisiki1） | MIT（原文见 `third_party_licenses/chisiki1-muse-agent-operations-kit.LICENSE`；本地仅做去重与路径/署名清理，程序正文为上游原文） |
+| skills/grounded-prompt-gate, skills/research-first | 作者原创 | MIT（随本仓库） |

@@ -1,7 +1,7 @@
 # AI Skills Public
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/installable%20skills-16-blue.svg)](#installable-skills)
+[![Skills](https://img.shields.io/badge/installable%20skills-20-blue.svg)](#installable-skills)
 [![Format](https://img.shields.io/badge/format-SKILL.md-green.svg)](#installable-skills)
 
 **Installable `SKILL.md` agent skills for Codex and compatible agents** —
@@ -33,8 +33,12 @@ npx skills add aoeking21/ai-skills-public --skill <skill-name> -g -a codex -y
 | `photo-env-video` | Photo-environment-adaptive video: read the photo's scene, map falling elements/light/mood, replicate trending formats with face lock |
 | `video-script-director` | Video script director: one-line film, five-beat arc, continuity bible, 14-field shot table with per-shot Flow cost |
 | `first-frame-video-director` | First-frame video prompts: face goes to the image, words only direct motion (blink/turn realism rules) |
+| `defect-discovery` | Latent-defect discovery for code audits: evidence-linked findings, explicit coverage statement (Phase 1 of 4) |
+| `defect-fixing-verification-loop` | Fix and verify a defect population: frozen design gate, phase-separated fixing, structure-derived final check (Phases 2-4) |
+| `grounded-prompt-gate` | Grounding, length and element checks for detailed prompts; segment/seconds/points accounting before paid generation |
+| `research-first` | Check X, GitHub and forums for an existing solution before building your own （先查再动手） |
 
-More skills (developer workflows, photography) are landing in
+More skills (photography directors) are landing in
 upcoming releases — see [CHANGELOG.md](CHANGELOG.md). Contributions welcome:
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
