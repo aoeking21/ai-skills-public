@@ -1,7 +1,7 @@
 # AI Skills Public
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/installable%20skills-20-blue.svg)](#installable-skills)
+[![Skills](https://img.shields.io/badge/installable%20skills-24-blue.svg)](#installable-skills)
 [![Format](https://img.shields.io/badge/format-SKILL.md-green.svg)](#installable-skills)
 
 **Installable `SKILL.md` agent skills for Codex and compatible agents** —
@@ -37,9 +37,12 @@ npx skills add aoeking21/ai-skills-public --skill <skill-name> -g -a codex -y
 | `defect-fixing-verification-loop` | Fix and verify a defect population: frozen design gate, phase-separated fixing, structure-derived final check (Phases 2-4) |
 | `grounded-prompt-gate` | Grounding, length and element checks for detailed prompts; segment/seconds/points accounting before paid generation |
 | `research-first` | Check X, GitHub and forums for an existing solution before building your own （先查再动手） |
+| `character-expression-director` | 60-emotion expression lexicon: everyday emotion words to image prompts and 6-second expression-change video timelines (FACS-based) |
+| `vibeshot-candid-photography` | Lifelike candid portrait prompts: accidental-snapshot feel, unconventional angles, natural occlusion, spatial depth |
+| `character-candid-photography` | Adult character COS / anime-character candid photography prompts: foreground occlusion, telephoto observation, phone-snapshot moments (fictional, consensual staging) |
+| `summer-boyfriend-pov` | One standalone summer swimwear candid photo of adults, partner/friend POV, single or group, character COS supported |
 
-More skills (photography directors) are landing in
-upcoming releases — see [CHANGELOG.md](CHANGELOG.md). Contributions welcome:
+See [CHANGELOG.md](CHANGELOG.md) for release history. Contributions welcome:
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---

@@ -66,3 +66,12 @@ Installed by copy (not `npx skills add`). find-skills is NOT linked into `agents
 | --- | --- | --- |
 | skills/defect-discovery, skills/defect-fixing-verification-loop | https://github.com/Chisiki1/muse-agent-operations-kit （© 2026 Chisiki1） | MIT（原文见 `third_party_licenses/chisiki1-muse-agent-operations-kit.LICENSE`；本地仅做去重与路径/署名清理，程序正文为上游原文） |
 | skills/grounded-prompt-gate, skills/research-first | 作者原创 | MIT（随本仓库） |
+
+## v1.0.0 摄影系技能来源 / Photography skills (2026-12-25)
+
+| 路径 | 来源 | 许可 |
+| --- | --- | --- |
+| skills/character-expression-director | 作者原创情绪词库；FACS 动作单元为 Ekman & Friesen 标准面部动作编码系统，对照表按标准 AU 编写，X @aisima2046 的 FACS 写法帖为灵感来源之一（未复制其文本） | MIT（随本仓库） |
+| skills/vibeshot-candid-photography, skills/character-candid-photography, skills/summer-boyfriend-pov | 作者原创 | MIT（随本仓库） |
+
+未收录（第三方来源许可未核清）：master-colorist-director（复刻 X 作者 Miller 的调色方法帖，无再分发许可）、rare-style-explorer（风格库部分蒸馏自 Midjourney SREF 画廊，许可未核清），均未随 v1.0.0 发布。

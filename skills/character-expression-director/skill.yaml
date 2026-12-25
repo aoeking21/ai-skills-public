@@ -1,0 +1,6 @@
+name: character-expression-director
+title: character-expression-director
+version: 1.1.0
+description: 人物表情情绪词库。把「开心、生气、难过、害怕」等日常情绪词转换为可直接用的表情生图提示词和 6 秒表情变化视频提示词；给肖像管线供给表情块（expression_en），给首帧视频供给 A2 表情变化时间轴。触发方式：「表情」「情绪」「微表情」、$character-expression-director。
+category: Work and knowledge
+include_in_prompt: false

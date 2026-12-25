@@ -1,0 +1,7 @@
+name: character-candid-photography
+title: character-candid-photography
+version: 1.0.0
+description: 将指定成年角色转译为真人 COS 或二次元角色摄影提示词，强调前景遮挡、长焦观察、手机快拍和发现镜头的电影化瞬间。适用于角色名驱动的虚构摆拍、隐蔽观察视角或
+  n=10 角色抓拍提示词；普通生活人像不属于本技能的主要范围。
+category: Work and knowledge
+include_in_prompt: false

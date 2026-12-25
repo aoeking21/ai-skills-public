@@ -5,8 +5,23 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
-### Planned
-- Photography director skills and a v1.0.0 release.
+## [1.0.0] - 2026-12-25
+
+### Added
+- Photography director skills under `skills/`: `character-expression-director`
+  (60-emotion expression lexicon with FACS-based action units, image prompts
+  and 6-second expression-change video timelines),
+  `vibeshot-candid-photography` (lifelike candid portrait prompts with
+  unconventional angles and natural occlusion),
+  `character-candid-photography` (adult character COS candid photography
+  prompts, fictional consensual staging), and `summer-boyfriend-pov`
+  (one standalone summer swimwear candid photo of adults, partner/friend POV).
+- Source and license notes for the photography skills in
+  `agents-skills/THIRD_PARTY_SKILLS.md`, including skills deliberately
+  excluded because their third-party license could not be verified.
+
+### Changed
+- README installable-skills table now lists 24 skills.
 
 ## [0.3.0] - 2026-12-21
 
